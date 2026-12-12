@@ -7,7 +7,7 @@ author_profile: true
 
 I study how listeners tune into variability in speech: different talkers, accents, dialects, and languages, encountered through the people they actually talk to. Much of psycholinguistics has treated that variability as noise to be controlled. My work treats it as the input that builds flexible perception and asks how it does so from childhood through older adulthood. My lab [S-CUBE](https://s-cube.lab.uiowa.edu/) works in the Department of Communication Sciences and Disorders and the Department of Psychological and Brain Sciences at the University of Iowa.
 
-<img width="748" height="511" alt="composition-and-perceptual-processing-of-voice_Transparent@2x" src="https://github.com/user-attachments/assets/27f3feac-7b29-48d6-891f-d84b99045640" />
+<img width="1280" height="720" alt="composition-and-perceptual-processing-of-voice_Transparent@2x" src="https://github.com/user-attachments/assets/27f3feac-7b29-48d6-891f-d84b99045640" />
 
 **Gradient speech categorization**
 Listeners do not sort speech sounds into all-or-none categories. They keep track of how good an example a sound is, and that gradiency is measurable with continuous tasks such as visual analogue scaling. Our earlier work showed that bilingual listeners' categorization is gradient rather than noisy (Kutlu, Chiu & McMurray, 2022), that forced-choice tasks hide this structure (Apfelbaum et al., 2022), and that school-age children become more gradient and more consistent over time rather than more categorical (Kutlu, Kim & McMurray, 2026). Children whose social networks include more languages also show more flexible categorization (Kutlu et al., 2024). Current projects ask what gradiency does for a listener: whether it predicts how well people understand unfamiliar accents, how prospective speech-language pathologists adapt to accented speech, and how categorization changes over the first years of adult second-language learning (with the Basque Center on Cognition, Brain and Language). With Bob McMurray, we are testing categorization consistency as a dimension of individual variation (NSF, 2025–2028). The next step is to follow the same listeners longitudinally and to extend these measures to different communities.
@@ -44,5 +44,5 @@ This work is collaborative by design. I currently work with more than 50 scholar
 
 <img width="1280" height="720" alt="Collaborations_map" src="https://github.com/user-attachments/assets/ac7f05ef-606c-44a2-9023-1251c511dee3" />
 
-<img width="748" height="511" alt="composition-and-perceptual-processing-of-voice_Transparent@2x" src="https://github.com/user-attachments/assets/cc07d896-4a73-41ea-b18e-a639574db815" />
+
 
